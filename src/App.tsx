@@ -1081,6 +1081,7 @@ export default function App() {
                     {skillsTab === 'Skills' && (
                       <div className="space-y-6">
                         <SkillsSection
+                          darkMode={darkMode}
                           onSelectProject={(url: string) => {
                             if (url.includes('napier')) {
                               const p = PROJECTS_DATA.find(x => x.id.includes('napier') || x.title.toLowerCase().includes('napier'));
